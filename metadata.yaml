@@ -1,8 +1,8 @@
 name: astrbot_plugin_ai_guard
 display_name: AI检测·守卫
 short_desc: 轻量双向文字审核、重复诱导临时屏蔽与管理确认
-desc: 本地筛查可疑文字，按会话动态调用当前主模型独立审核，支持脱敏通知和 SQLite 审计。请关闭流式输出。
-version: 2.0.0
+desc: 模型请求前按需审核，发送前复查文字，支持 QQ 脱敏合并转发和异常汇总。请关闭流式输出。
+version: 2.1.0
 author: yuebai
 repo: https://github.com/yuebai5203/astrbot_plugin_ai_guard
 astrbot_version: ">=4.24.1"
